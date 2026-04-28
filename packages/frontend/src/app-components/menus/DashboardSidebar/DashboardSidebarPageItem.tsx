@@ -69,7 +69,7 @@ export const DashboardSidebarPageItem = ({
           position: "absolute",
           top: "41.5%",
           right: 0,
-          transform: "translateY(-25%) rotate(-90deg)",
+          transform: "translateY(-25%) rotate(90deg)",
           fontSize: 18,
           color: selectedColor,
           fill: "currentColor",
@@ -79,7 +79,7 @@ export const DashboardSidebarPageItem = ({
         ? {
             ml: 0.5,
             fontSize: 20,
-            transform: `rotate(${expanded ? 0 : -90}deg)`,
+            transform: `rotate(${expanded ? 0 : 90}deg)`,
             transition: "transform 0.1s",
             color: selectedColor,
             fill: "currentColor",
